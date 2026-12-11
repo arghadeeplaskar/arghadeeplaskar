@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="./banner.png" width="100%" alt="Arghadeep Laskar — Systems & Low-Level Developer"/>
 
 # Arghadeep Laskar
 
